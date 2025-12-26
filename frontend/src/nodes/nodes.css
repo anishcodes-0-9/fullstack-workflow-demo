@@ -1,0 +1,65 @@
+/* nodes.css */
+
+.base-node {
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 10px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.base-node__title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #24292f;
+}
+
+.base-node__content {
+  font-size: 13px;
+  color: #57606a;
+}
+
+.base-node__content label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.base-node__content input,
+.base-node__content select {
+  font-size: 12px;
+  padding: 4px 6px;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+}
+
+.base-node__content input:focus,
+.base-node__content select:focus {
+  outline: none;
+  border-color: #0969da;
+}
+
+.base-node__handle {
+  width: 10px;
+  height: 10px;
+  background: #0969da;
+  border: 2px solid #ffffff;
+}
+.base-node--start {
+  border: 2px solid #22c55e;
+}
+
+.base-node--end {
+  border: 2px solid #3b82f6;
+}
+
+.base-node__badge {
+  margin-left: 8px;
+  padding: 2px 6px;
+  font-size: 10px;
+  border-radius: 4px;
+  background: #eee;
+}
